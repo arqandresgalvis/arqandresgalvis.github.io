@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrés Galvis | Portafolio</title>
+<meta name="description" content="Restaurantes, comercio y centros deportivos diseñados y construidos por Andrés Galvis Arquitecto.">
+<meta property="og:title" content="Andrés Galvis | Portafolio">
+<meta property="og:description" content="Restaurantes, comercio y centros deportivos diseñados y construidos por Andrés Galvis Arquitecto.">
+<meta property="og:image" content="https://arqandresgalvis.github.io/og.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,300;125,400;125,600;125,800;125,900&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cinematográfica, sobria, de estudio — poco texto, imagen enorme
+   IDEA: una exposición de láminas: cada proyecto ocupa una pared completa, numerado como en sala
+   PICTURE: el render a sangre, título gigante extendido encima, ficha de vidrio con los datos
+   COLOUR and TYPE: Concrete Black + Studio White, cian solo en acentos; Archivo extendida 800/900 + Montserrat
+   LAYOUT: portada, índice 01–07, un proyecto por pantalla con dos vistas extra, cierre de contacto */
+:root{color-scheme:dark;--bg:#1c1a1a;--ink:#fffef0;--mut:rgba(255,254,240,.66);--dim:rgba(255,254,240,.4);--line:rgba(255,254,240,.16);--cy:#88e7fa;--glass:rgba(28,26,26,.42)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.x{font-family:Archivo,sans-serif;font-stretch:125%}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+
+/* NAV */
+nav.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;gap:20px;padding:18px max(4vw,18px);transition:background .3s,backdrop-filter .3s}
+nav.top.solid{background:rgba(28,26,26,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav.top .lg img{height:30px;width:auto}
+nav.top .links{margin-left:auto;display:flex;gap:6px;align-items:center}
+nav.top .links a{text-decoration:none;font:600 11px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:.14em;padding:12px 14px;border-radius:99px;color:var(--mut)}
+nav.top .links a:hover{color:var(--ink)}
+nav.top .links a.cta{color:#1c1a1a;background:var(--ink);padding:12px 16px}
+nav.top .links a.cta:hover{background:var(--cy)}
+@media(max-width:700px){nav.top .links a:not(.cta){display:none}nav.top .lg img{height:24px}}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;transform:scale(1.08);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,26,26,.35) 0%,rgba(28,26,26,0) 22%,rgba(28,26,26,.1) 45%,rgba(28,26,26,.7) 72%,#1c1a1a 100%)}
+@media(max-width:700px){.hero .bg img{object-position:6% 42%}}
+@media(min-width:901px){
+  .hero .bg{left:auto;width:min(52vw,820px)}
+  .hero .bg img{object-position:8% 40%}
+  .hero::before{background:linear-gradient(90deg,#1c1a1a 0%,#1c1a1a calc(100% - min(52vw,820px)),rgba(28,26,26,.5) calc(100% - min(52vw,820px) + 30px),rgba(28,26,26,0) calc(100% - min(52vw,820px) + 200px)),linear-gradient(180deg,rgba(28,26,26,.35) 0%,rgba(28,26,26,0) 25%,rgba(28,26,26,0) 62%,rgba(28,26,26,.75) 90%,#1c1a1a 100%)}
+}
+.hero .in{padding:0 max(4vw,18px) clamp(28px,5vh,56px);display:grid;gap:22px}
+.hero .meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:500 11px/1.4 Archivo,sans-serif;font-stretch:125%;letter-spacing:.22em;color:var(--mut)}
+.hero h1{margin:0;font:900 clamp(46px,11.5vw,184px)/.86 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 .thin{font-weight:100;font-stretch:100%;letter-spacing:.01em}
+.hero .row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.hero p.lead{margin:0;max-width:40ch;color:var(--mut);font-size:clamp(14px,1.3vw,16px)}
+.go{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font:600 11px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:.18em;min-height:48px}
+.go i{width:50px;height:50px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:18px;transition:background .2s,color .2s,border-color .2s}
+.go:hover i{background:var(--cy);color:#1c1a1a;border-color:var(--cy)}
+
+/* INDEX */
+.index{padding:clamp(40px,7vw,96px) max(4vw,18px) clamp(30px,5vw,64px)}
+.index h2{margin:0 0 26px;font:600 11px/1.4 Archivo,sans-serif;font-stretch:125%;letter-spacing:.24em;color:var(--dim)}
+.index ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.index li a{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:16px;padding:18px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s,color .25s}
+.index li a:hover{padding-left:16px;color:var(--cy)}
+.index .n{font:400 13px/1 Archivo,sans-serif;font-stretch:125%;color:var(--dim)}
+.index .t{font:800 clamp(20px,3.4vw,42px)/1.05 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em}
+.index .c{font-size:13px;color:var(--mut);text-align:right}
+@media(max-width:600px){.index li a{grid-template-columns:40px minmax(0,1fr)}.index .c{grid-column:2;text-align:left;margin-top:-8px}}
+
+/* PROJECT */
+.p{position:relative;isolation:isolate;border-top:1px solid var(--line);padding-bottom:clamp(40px,6vw,80px)}
+.p .bg{position:relative;height:min(80vh,820px);min-height:440px;overflow:hidden;cursor:zoom-in}
+.p .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.p.on .bg img{transform:scale(1)}
+.p .bg::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(28,26,26,.55) 0%,rgba(28,26,26,0) 20%,rgba(28,26,26,0) 70%,rgba(28,26,26,.75) 92%,#1c1a1a 100%)}
+.p .num{position:absolute;top:clamp(84px,12vh,120px);right:max(4vw,18px);z-index:2;font:300 clamp(40px,6vw,92px)/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;pointer-events:none;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.p .num small{font-size:.32em;color:var(--mut);vertical-align:top;margin-left:6px;letter-spacing:.06em}
+.p .cat{position:absolute;top:clamp(92px,13vh,132px);left:max(4vw,18px);z-index:2;font:600 11px/1.4 Archivo,sans-serif;font-stretch:125%;letter-spacing:.22em;pointer-events:none;display:flex;align-items:center;gap:10px;text-shadow:0 1px 16px rgba(0,0,0,.5)}
+.p .cat::before{content:"";width:28px;height:1px;background:var(--cy)}
+.p .in{position:relative;z-index:2;padding:0 max(4vw,18px);margin-top:calc(-.55 * clamp(44px,8.4vw,128px));display:grid;gap:24px}
+.p h3{margin:0;font:900 clamp(44px,8.4vw,128px)/.88 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+.p .row{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:18px;align-items:start}
+.card{background:rgba(255,254,240,.04);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card p{margin:0 0 14px;font-size:14.5px;line-height:1.55}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:12.5px}
+.card dt{color:var(--mut)}
+.card dd{margin:0;font-weight:600}
+.thumbs{display:flex;gap:12px;justify-content:flex-end}
+.thumbs button{all:unset;cursor:zoom-in;width:min(24vw,320px);aspect-ratio:4/3;border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative;flex:none}
+.thumbs button:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.thumbs img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.thumbs button:hover img{transform:scale(1.06)}
+.thumbs button::after{content:"+";position:absolute;right:10px;bottom:8px;width:28px;height:28px;border-radius:50%;background:rgba(28,26,26,.6);display:grid;place-items:center;font-size:16px;line-height:1}
+/* espejo: título a la derecha */
+@media(min-width:861px){
+  .p.r h3{text-align:right}
+  .p.r .row{grid-template-columns:minmax(0,1fr) minmax(0,400px)}
+  .p.r .card{order:2}
+  .p.r .thumbs{justify-content:flex-start}
+  /* dividido: imagen a un lado, texto al otro */
+  .p.s{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:stretch;padding-bottom:0;min-height:min(92vh,900px)}
+  .p.s .bg{height:auto;min-height:100%}
+  .p.s .bg::after{background:linear-gradient(180deg,rgba(28,26,26,.45) 0%,rgba(28,26,26,0) 22%)}
+  .p.s .in{margin:0;padding:clamp(110px,14vh,150px) max(4vw,18px) clamp(40px,6vw,72px) clamp(28px,4vw,56px);align-content:end;gap:22px}
+  .p.s h3{font-size:clamp(40px,5.2vw,84px)}
+  .p.s .row{grid-template-columns:minmax(0,1fr)}
+  .p.s .thumbs{justify-content:flex-start}
+  .p.s .thumbs button{width:calc(50% - 6px);flex:none}
+  .p.s .num{right:max(4vw,18px)}
+  .p.s.r .bg{order:2}
+  .p.s.r .in{padding-left:max(4vw,18px);padding-right:clamp(28px,4vw,56px)}
+  .p.s.r h3{text-align:left}
+  .p.s.r .cat{left:max(4vw,18px)}
+  .p.s.r .num{right:calc(100% * 1.25 / 2.25 + clamp(28px,4vw,56px))}
+  .p.s .card{order:0}
+  .p.s:not(.r) .cat{left:calc(100% * 1.25 / 2.25 + clamp(28px,4vw,56px))}
+}
+@media(max-width:860px){
+  .p{padding-bottom:44px}
+  .p .bg{height:68svh;min-height:420px}
+  .p .in{margin-top:clamp(-140px,-17vw,-80px)}
+  .p .row{grid-template-columns:minmax(0,1fr)}
+  .thumbs{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;margin-right:calc(-1 * max(4vw,18px))}
+  .thumbs button{width:72vw;max-width:340px;scroll-snap-align:start}
+  .p .num{top:92px}
+  .p .cat{top:100px}
+}
+
+/* CLOSE */
+.close{padding:clamp(70px,12vw,160px) max(4vw,18px) 40px;text-align:center;position:relative;overflow:hidden}
+.close .iso{width:86px;margin:0 auto 28px;opacity:.9}
+.close h2{margin:0 auto;max-width:14ch;font:900 clamp(38px,7.4vw,118px)/.9 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance}
+.close p{color:var(--mut);margin:22px auto 34px;max-width:42ch}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 24px;border-radius:99px;text-decoration:none;font:700 12px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:.12em;border:1px solid var(--line)}
+.btn.main{background:var(--cy);color:#1c1a1a;border-color:var(--cy)}
+.btn:hover{border-color:var(--ink)}
+.btn svg{width:18px;height:18px}
+.contact{margin-top:28px;display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;font-size:13.5px;color:var(--mut)}
+.contact a{text-decoration:none}
+.contact a:hover{color:var(--cy)}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:30px max(4vw,18px) 34px;border-top:1px solid var(--line);font:600 10.5px/1.4 Archivo,sans-serif;font-stretch:125%;letter-spacing:.24em;color:var(--dim)}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(14,13,13,.94);display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;object-fit:contain}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(28,26,26,.7);color:var(--ink);font-size:20px;cursor:pointer}
+.lb .x1{top:16px;right:16px}.lb .pv{left:16px;top:50%;translate:0 -50%}.lb .nx{right:16px;top:50%;translate:0 -50%}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.on .rv,.rv.on{opacity:1;transform:none}
+.on .rv:nth-child(2){transition-delay:.12s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero .bg img,.p .bg img{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav class="top" id="nav">
+  <a class="lg" href="#inicio" aria-label="Inicio"><img src="logo.png" alt="Andrés Galvis Arquitecto"></a>
+  <div class="links">
+    <a href="#proyectos">PROYECTOS</a>
+    <a href="#contacto">CONTACTO</a>
+    <a class="cta" href="https://wa.me/573167565439?text=Hola%20Andr%C3%A9s%2C%20vi%20tu%20portafolio%20y%20quiero%20agendar%20mi%20proyecto" target="_blank" rel="noopener">AGENDA TU PROYECTO →</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="bg"><img src="portada.jpg" alt="Fachada curva blanca contra el cielo" fetchpriority="high"></div>
+  <div class="in">
+    <div class="meta"><span>PORTAFOLIO 2025 — 2026</span><span>COLOMBIA — USA</span></div>
+    <h1><span>Moderna</span><span class="thin">arquitectura</span></h1>
+    <div class="row">
+      <p class="lead">Diseño espacios con los que tus clientes se quedan. Restaurantes, comercio, centros deportivos e interiores.</p>
+      <a class="go" href="#proyectos"><i>↓</i>VER PROYECTOS</a>
+    </div>
+  </div>
+</header>
+
+<section class="index" id="proyectos">
+  <h2>SELECCIÓN DE PROYECTOS</h2>
+  <ol id="idx"></ol>
+</section>
+
+<main id="list"></main>
+
+<section class="close" id="contacto">
+  <img class="iso" src="iso.png" alt="">
+  <h2>Diseñamos lo extraordinario</h2>
+  <p>¿Tienes un local, un restaurante o una casa en mente? Cuéntame tu proyecto y lo aterrizamos juntos.</p>
+  <div class="btns">
+    <a class="btn main" href="https://wa.me/573167565439?text=Hola%20Andr%C3%A9s%2C%20vi%20tu%20portafolio%20y%20quiero%20agendar%20mi%20proyecto" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      AGENDA TU PROYECTO
+    </a>
+    <a class="btn" href="https://www.instagram.com/andresgalvis_arq/" target="_blank" rel="noopener">INSTAGRAM</a>
+  </div>
+  <div class="contact">
+    <span>WhatsApp +57 316 756 5439</span>
+    <a href="mailto:arq.andresgalvis@gmail.com">arq.andresgalvis@gmail.com</a>
+    <a href="https://www.instagram.com/andresgalvis_arq/" target="_blank" rel="noopener">@andresgalvis_arq</a>
+    <a href="https://www.tiktok.com/@arq.andresgalvis" target="_blank" rel="noopener">TikTok @arq.andresgalvis</a>
+  </div>
+</section>
+
+<footer><span>ANDRÉS GALVIS · ARQUITECTO</span><span>COLOMBIA — USA</span><span>© 2026</span></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Vista ampliada">
+  <img id="lbi" alt="">
+  <button class="x1" id="lbx" aria-label="Cerrar">✕</button>
+  <button class="pv" id="lbp" aria-label="Anterior">←</button>
+  <button class="nx" id="lbn" aria-label="Siguiente">→</button>
+</div>
+
+<script>
+{
+const P=[
+ {k:'terra',l:'s',t:'Terra Patagonia',c:'Restaurante',y:'2026',a:'Arquitectura interior y fachada',d:'Ladrillo, concreto y fuego: un restaurante de dos niveles con carácter de refugio patagónico.',pos:'50% 60%',alt:['Fachada de Terra Patagonia de noche','Mezzanine con chimenea','Salón principal con sillas azules']},
+ {k:'elite',t:'Estación Élite',c:'Centro deportivo',y:'2026',a:'Diseño arquitectónico e interior',d:'Alto rendimiento: circulación central, luz lineal azul y zonas de recuperación con inmersión en frío.',pos:'50% 50%',alt:['Circulación central de Estación Élite','Recepción y zona funcional','Zona de recuperación']},
+ {k:'feel',l:'r',t:'Feel Fresco',c:'Burger club',y:'2025',a:'Arquitectura, interiorismo y fachada',d:'Neón retro, rosa saturado y una terraza tropical que se vive de noche. Segunda sede de la marca.',pos:'52% 45%',alt:['Fachada nocturna de Feel Fresco con letrero de neón','Terraza con escudo FF y mesas rosadas','Interior con cocina abierta, menú iluminado y escalera']},
+ {k:'diboc',t:'Diboc',c:'Showroom y oficina',y:'2025',a:'Arquitectura e interiorismo',d:'Pabellón cálido en madera y estuco, con una curva que firma la fachada y un interior sobrio en concreto.',pos:'72% 60%',alt:['Fachada de Diboc con toldo y deck de madera','Recepción interior en concreto y nogal','Terraza nocturna hacia la oficina']},
+ {k:'bears',l:'r',t:'Bears Coffee',c:'Cafetería',y:'2026',a:'Interiorismo y fachada',d:'Café de inspiración coreana: madera clara, luz cálida y una terraza entre bambú que invita a quedarse.',pos:'60% 50%',alt:['Fachada nocturna de Bears Coffee con terraza','Banca y mesas en madera','Vitrina de postres y barra']},
+ {k:'mundo',t:'Mundo Bebé',c:'Retail infantil',y:'2026',a:'Fachada e interiorismo comercial',d:'Una tienda pensada como juego: nubes en fachada, arcos de color y un interior suave con café y peluquería infantil.',pos:'62% 45%',alt:['Fachada de Mundo Bebé con nubes y arcos','Zona de caja y exhibición en verde menta','Café y peluquería infantil']},
+ {k:'shawi',l:'s r',t:'Shawi',c:'Comida rápida',y:'2026',a:'Interiorismo y fachada',d:'Negro, acero y luz lineal: un local compacto, directo y fácil de recordar.',pos:'50% 30%',alt:['Fachada de Shawi','Barra y circulación interior','Vista posterior hacia la cocina']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const N=String(P.length).padStart(2,'0');
+document.getElementById('idx').innerHTML=P.map((p,i)=>`<li><a href="#p-${p.k}"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="t">${esc(p.t)}</span><span class="c">${esc(p.c)} · ${p.y}</span></a></li>`).join('');
+document.getElementById('list').innerHTML=P.map((p,i)=>`
+<section class="p ${p.l||''}" id="p-${p.k}">
+  <div class="bg" data-p="${i}" data-i="0" role="button" tabindex="0" aria-label="Ampliar imagen principal de ${esc(p.t)}"><img src="${p.k}-0.jpg" alt="${esc(p.alt[0])}" loading="lazy" style="object-position:${p.pos}"></div>
+  <div class="cat">${esc(p.c).toUpperCase()}</div>
+  <div class="num">${String(i+1).padStart(2,'0')}<small>/ ${N}</small></div>
+  <div class="in">
+    <h3 class="rv">${esc(p.t)}</h3>
+    <div class="row rv">
+      <div class="card"><p>${esc(p.d)}</p><dl><dt>Categoría</dt><dd>${esc(p.c)}</dd><dt>Alcance</dt><dd>${esc(p.a)}</dd><dt>Año</dt><dd>${p.y}</dd></dl></div>
+      <div class="thumbs">${[1,2].map(j=>`<button data-p="${i}" data-i="${j}" aria-label="Ver ${esc(p.alt[j])}"><img src="${p.k}-${j}.jpg" alt="${esc(p.alt[j])}" loading="lazy"></button>`).join('')}</div>
+    </div>
+  </div>
+</section>`).join('');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on')}}),{threshold:.18});
+document.querySelectorAll('.p').forEach(s=>io.observe(s));
+
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',window.scrollY>40);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');let cp=0,ci=0;
+const show=()=>{const p=P[cp];lbi.src=`${p.k}-${ci}.jpg`;lbi.alt=p.alt[ci]};
+const open=(p,i)=>{cp=p;ci=i;show();lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbx').focus()};
+const close=()=>{lb.classList.remove('open');document.body.style.overflow=''};
+const step=d=>{ci+=d;if(ci>2){ci=0;cp=(cp+1)%P.length}if(ci<0){ci=2;cp=(cp-1+P.length)%P.length}show()};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(t){open(+t.dataset.p,+t.dataset.i)}});
+document.addEventListener('keydown',e=>{
+  if(lb.classList.contains('open')){if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);return}
+  const t=e.target.closest&&e.target.closest('.bg[data-p]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+t.dataset.p,0)}
+});
+document.getElementById('lbx').addEventListener('click',close);
+document.getElementById('lbn').addEventListener('click',e=>{e.stopPropagation();step(1)});
+document.getElementById('lbp').addEventListener('click',e=>{e.stopPropagation();step(-1)});
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+}
+</script>
+</body>
+</html>
